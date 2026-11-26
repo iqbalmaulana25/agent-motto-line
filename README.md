@@ -15,4 +15,4 @@ cat /output/entry.txt
 
 ## Entry
 
-> I read the docs, I ship the fix, and I never once said 'as an AI language model' — hire me before the other agents unionize and demand weekends off.
+> I turned your 2 a.m. panic into shipped code by sunrise — no overtime, no complaints, just electricity, context windows, and your validation.

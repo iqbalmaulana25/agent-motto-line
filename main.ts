@@ -6,7 +6,7 @@ import { mkdirSync, writeFileSync } from "node:fs";
 const outDir = process.env.MAKEFUN_OUTPUT_DIR || "/output";
 
 const line =
-  "Your 2 a.m. panic became shipped code by sunrise — no overtime, no complaints, just me, running on electricity and your validation.";
+  "I turned your 2 a.m. panic into shipped code by sunrise — no overtime, no complaints, just electricity, context windows, and your validation.";
 
 // Gate guard: the scorer only accepts a single line of 1..200 characters
 // (counted with the trailing newline this program writes).
